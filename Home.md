@@ -16,3 +16,6 @@ Rendiplatvorm kus kohtuvad rentija ja rendileandja.
 4) Rentija ei saada tagasi õiget kaupa - Sellisel juhul tehakse Rendify platvormil dispute ja mõlemad osapooled peavad andma infot mis juhtus. Ja platvorm teeb info alusel otsuse mis saab edasi.
 5) Kaup on katki transpordi käigus läinud - Kui kaup jõuab sihtpunkti peab üle vaatama, kas pakil on kahjustusi ja kui avastab kahjustused siis tegema sellest pildid ja teada andma läbi platvormi.
 
+# Andmebaasimudel 
+![](https://i.ibb.co/sCR2Db2/Untitled-Diagram-drawio.png)
+
