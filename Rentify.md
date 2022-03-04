@@ -1,6 +1,6 @@
 # Probleem
 Inimestel seisab kasutuna kodus väga palju erinevat elektroonika seadmeid, mille pealt saaks raha teenida neid välja rentides. 
-Samuti tahavad inimesed enne mingi elektroonika seadme ostmist testida. 
+Samuti tahavad inimesed enne mingi elektroonika seadme ostmist testida ja tihti on neil vaja näiteks arvutihiirt ainult mõneks päevaks või nädalaks. 
 
 # Lahendus
 Rendiplatvorm kus kohtuvad rentija ja rendileandja.
