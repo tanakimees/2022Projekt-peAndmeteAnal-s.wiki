@@ -27,6 +27,10 @@ https://www.youtube.com/watch?v=DWZ1TjtH9XU
 # Jira
 https://ametikooliprojekt.atlassian.net/jira/software/projects/REN/boards/1
 
+# Figma 
+https://www.figma.com/file/BO8Oi3JGl8qHNhJlbflU9A/Untitled?node-id=0%3A1
+
+
 # Project flow
 
 ![](https://i.ibb.co/mSVFdQQ/IMG-20220302-141921.jpg)
