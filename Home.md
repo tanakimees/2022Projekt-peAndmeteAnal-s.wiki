@@ -19,3 +19,13 @@ Rendiplatvorm kus kohtuvad rentija ja rendileandja.
 # Andmebaasimudel 
 ![](https://i.ibb.co/sCR2Db2/Untitled-Diagram-drawio.png)
 
+# Jira
+https://ametikooliprojekt.atlassian.net/jira/software/projects/REN/boards/1
+
+# Workflow
+https://i.ibb.co/mSVFdQQ/IMG-20220302-141921.jpg
+https://i.ibb.co/wdP43Cv/IMG-20220302-162705.jpg
+https://i.ibb.co/nQhyx8Q/IMG-20220302-164532.jpg
+https://i.ibb.co/8c1chFN/IMG-20220302-164534.jpg
+https://i.ibb.co/1QT0L2R/IMG-20220303-124207.jpg
+
