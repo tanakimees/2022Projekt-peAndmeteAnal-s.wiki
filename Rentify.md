@@ -1,13 +1,15 @@
-
-
 # Probleem
 Inimestel seisab kasutuna kodus väga palju erinevat elektroonika seadmeid, mille pealt saaks raha teenida neid välja rentides. 
 Samuti tahavad inimesed enne mingi elektroonika seadme ostmist testida. 
 
 # Lahendus
-Rendiplatvorm kus kohtuvad rentija ja rendileandja. 
+Rendiplatvorm kus kohtuvad rentija ja rendileandja.
+Platvormi on intregeeritud pangalingid ja ka tarnemeetodid. 
+
 1) Rendile andja saab teenida raha korduvalt ühe seadme pealt. 
-2) Rentija saab odavalt proovida seadmeid enne kui reaalselt ostma hakkab
+2) Rentija saab odavalt proovida seadmeid enne kui reaalselt ostma hakkab.
+
+
 
 # Video
 https://www.youtube.com/watch?v=DWZ1TjtH9XU
