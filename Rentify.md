@@ -8,9 +8,8 @@ Platvormi on intregeeritud pangalingid ja ka tarnemeetodid.
 
 1) Rendile andja saab teenida raha korduvalt ühe seadme pealt. 
 2) Rentija saab odavalt proovida seadmeid enne kui reaalselt ostma hakkab.
-
-![](https://i.ibb.co/dPkv1fJ/275170426-367861008270046-6499548168371846956-n.jpg)
-![](https://i.ibb.co/p1QWYk3/IMG-20220304-111146.jpg)
+![image](https://user-images.githubusercontent.com/14327147/156736950-38c6b0ed-833e-43e6-8eec-118c749d8fee.png)
+![image](https://user-images.githubusercontent.com/14327147/156736976-af0ca988-2150-4781-a117-241b32ee62ff.png)
 
 # Video
 https://www.youtube.com/watch?v=DWZ1TjtH9XU
