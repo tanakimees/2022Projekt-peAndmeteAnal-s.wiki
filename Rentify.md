@@ -1,12 +1,12 @@
 # Probleem
-Inimestel seisab kasutuna kodus väga palju erinevat elektroonika seadmeid, mille pealt saaks raha teenida neid välja rentides. 
+Inimestel seisab kasutuna kodus väga palju erinevat elektroonika seadmeid, mis tihti seisavad kasutuna
 Samuti tahavad inimesed enne mingi elektroonika seadme ostmist testida ja tihti on neil vaja näiteks arvutihiirt ainult mõneks päevaks või nädalaks. 
 
 # Lahendus
 Rendiplatvorm kus kohtuvad rentija ja rendileandja.
 Platvormi on intregeeritud pangalingid ja ka tarnemeetodid. 
 
-1) Rendile andja saab teenida raha korduvalt ühe seadme pealt. 
+1) Rendile andja saab teenida raha korduvalt ühe seadme pealt.
 2) Rentija saab odavalt proovida seadmeid enne kui reaalselt ostma hakkab.
 ![image](https://user-images.githubusercontent.com/14327147/156736950-38c6b0ed-833e-43e6-8eec-118c749d8fee.png)
 ![image](https://user-images.githubusercontent.com/14327147/156736976-af0ca988-2150-4781-a117-241b32ee62ff.png)
